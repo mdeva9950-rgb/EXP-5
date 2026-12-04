@@ -89,31 +89,31 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation (RL = 100 Ω, constant)
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |5 |2.50 |
+| 2 |7 |3.50 |
+| 3 |10 |5.0 |
+| 4 |15 |6.26 |
+| 5 |17 |6.28 |
+| 6 |20 |6.29 |
+| 7 |25 |6.31 |
+| 8 |30 |6.33 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation (Vin =18 V, constant)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |50 |6.0 |
+| 2 |75 |6.27 |
+| 3 |100 |6.28 |
+| 4 |150 |6.29 |
+| 5 |175 |6.30 |
+| 6 |200 |6.30 |
+| 7 |250 |6.30 |
+| 8 |300 |6.30 |
 
 ## FORMULAE
 
